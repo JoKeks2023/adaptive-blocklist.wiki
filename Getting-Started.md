@@ -49,10 +49,10 @@ The DNS filter only helps for devices that actually ask it.
 
 ## 5. Add the blocklist
 
-1. Open the [configurator](https://jokeks2023.github.io/adaptive-blocklist/) and choose the **Desktop** profile.
-2. **Start safely:** switch off the **Telemetry** module (marked high risk). It can block updates or smart-home features.
-   You can add it later, see section 7.
-3. Copy the address shown under **Your list** and follow the **How to use your list** steps for your DNS filter.
+1. Open the [configurator](https://jokeks2023.github.io/adaptive-blocklist/) and choose your **device type** (for example Smart TV or Mobile).
+2. **Pick your brand(s)** under *Your brands* (for example Samsung). Only the brands you select are blocked, so nothing of yours breaks by accident.
+3. **Start safely:** switch off the **Telemetry** module (marked high risk). It can block updates or smart-home features. You can add it later, see section 7.
+4. Copy the address shown under **Your list** and follow the **How to use your list** steps for your DNS filter.
    In short:
    - **Pi-hole:** *Group Management → Adlists* (called *Lists* in v6) → paste → *Add* → *Tools → Update Gravity*.
    - **AdGuard Home:** *Filters → DNS blocklists → Add blocklist → Add a custom list* → paste → save.
