@@ -4,7 +4,7 @@
 No. Paste the list address into Pi-hole or AdGuard Home; it fetches and updates the list itself. Only custom combinations from the configurator can be downloaded as a TXT file (they have no permanent address).
 
 **Which device type should I choose?**
-Pick the closest one (Smart TV, Smart Home, Mobile, Gaming, Desktop, Universal), then add or remove **vendors** (Samsung, Amazon, Apple, ...) and **modules** (Advertising, Tracking, Telemetry, Malware) to match your devices.
+Pick the closest one (Smart TV, Smart Home, Mobile, Gaming, Desktop, Universal), then select **your brand(s)** (Samsung, LG, Apple, ...). The configurator shows the permanent addresses to add to your DNS filter, for example *Smart TV + LG* = the Smart TV list plus the LG list. Smart TV, Smart Home and Gaming contain only malware protection by default; you can add ad and tracker **modules** if you want them.
 
 **What is the difference between a module and a vendor?**
 A *module* blocks a kind of thing (ads, trackers, malware, telemetry). A *vendor* blocks the built-in telemetry of one manufacturer, so you only block what you own.
